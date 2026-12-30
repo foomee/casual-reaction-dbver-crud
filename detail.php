@@ -1,7 +1,6 @@
 <?php
 
-require_once __DIR__ . "/db.php";
-require_once __DIR__ . "/functions.php";
+require_once __DIR__ . "/includes/init.php";
 require_once __DIR__ . "/reactions.php";
 
 // URLから作品IDを取得
