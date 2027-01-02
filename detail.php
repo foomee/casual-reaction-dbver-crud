@@ -39,6 +39,17 @@ if (!$work) {
 <body>
 
     <main class="container work-detail">
+        <?php if (
+            isset($_SESSION["role"], $_SESSION["creator_id"])
+            && $_SESSION["role"] === "creator"
+            && (int)$work["creator_id"] === (int)$_SESSION["creator_id"]
+        ): ?>
+
+            <a href="edit.php?id=<?= h($work["id"]) ?>">
+                作品を編集
+            </a>
+
+        <?php endif; ?>
 
         <!-- 作品タイトル -->
         <h1 class="work-title"><?= h($work["title"]) ?></h1>
