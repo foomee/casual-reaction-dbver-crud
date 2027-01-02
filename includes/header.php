@@ -25,6 +25,10 @@
             <?php elseif ($_SESSION["role"] === "user"): ?>
                 <span>ユーザー</span>
             <?php endif; ?>
+
+            <?php if (isset($_SESSION["role"])): ?>
+                <a href="logout.php">ログアウト</a>
+            <?php endif; ?>
             
         </nav>
 
