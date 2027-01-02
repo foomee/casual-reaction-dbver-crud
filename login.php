@@ -22,6 +22,7 @@ require_once __DIR__ . "/get_creators.php";
 
         <form action="login_process.php" method="POST">
 
+            <input type="hidden" name="role" value="creator">
             <?php foreach ($creators as $creator): ?>
 
                 <button
@@ -34,6 +35,12 @@ require_once __DIR__ . "/get_creators.php";
 
             <?php endforeach; ?>
 
+        </form>
+
+        <form action="login_process.php" method="POST">
+            <button type="submit" name="role" value="user">
+                ユーザーログイン
+            </button>
         </form>
 
     </main>
